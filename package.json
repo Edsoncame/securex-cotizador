@@ -1,0 +1,46 @@
+{
+  "name": "securex-cotizador",
+  "version": "0.1.0",
+  "description": "Embeddable currency exchange widget for Peru (USD/PEN). Live rates and calculator. No dependencies, vanilla JS.",
+  "license": "MIT",
+  "author": "Edson Campaña Meléndez <edsoncame@securex.pe> (https://securex.pe)",
+  "homepage": "https://github.com/Edsoncame/securex-cotizador",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Edsoncame/securex-cotizador.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Edsoncame/securex-cotizador/issues"
+  },
+  "keywords": [
+    "peru",
+    "tipo-de-cambio",
+    "exchange-rate",
+    "currency-converter",
+    "cotizador",
+    "widget",
+    "embed",
+    "fintech",
+    "dolar",
+    "soles",
+    "usd-pen"
+  ],
+  "main": "dist/widget.js",
+  "browser": "dist/widget.min.js",
+  "unpkg": "dist/widget.min.js",
+  "jsdelivr": "dist/widget.min.js",
+  "files": [
+    "dist",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node build.js",
+    "test": "node -e \"require('./src/widget.js'); console.log('Smoke test OK')\""
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
